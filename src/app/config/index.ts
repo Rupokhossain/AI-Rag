@@ -45,7 +45,7 @@ export default {
   google_client_secret: process.env.GOOGLE_CLIENT_SECRET!,
 
   openrouter_api_key: process.env.OPENROUTER_API_KEY!,
-  opernrouter_chat_model: process.env.OPENROUTER_CHAT_MODEL!,
+  openrouter_chat_model: process.env.OPENROUTER_CHAT_MODEL!,
   openrouter_fallback_chat_models: process.env.OPENROUTER_FALLBACK_CHAT_MODELS,
   openrouter_embedding_model: process.env.OPENROUTER_EMBEDDING_MODEL!,
 };
